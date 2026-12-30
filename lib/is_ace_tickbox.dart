@@ -15,10 +15,11 @@ class IsAceTickBox extends StatelessWidget {
       child: ConstrainedBox(
         constraints: BoxConstraints(minWidth: double.infinity),
         child: Wrap(
-          spacing: 4,
           alignment: .spaceBetween,
+          crossAxisAlignment: .center,
+          spacing: 4,
           children: [
-            Text('Betting in aces?', style: theme.textTheme.titleLarge),
+            Text('Betting in aces?', style: theme.textTheme.bodyMedium),
             Checkbox(
               value: perudoState.isAce,
               onChanged: (_) => perudoState.toggleIsAce(),

@@ -39,14 +39,14 @@ class BettingOdds extends StatelessWidget {
                 Row(
                   mainAxisSize: .min,
                   children: [
-                    Text('Probability of ', style: theme.textTheme.titleLarge),
+                    Text('Probability of ', style: theme.textTheme.titleMedium),
                     Text(
                       '${perudoState.diceBetCount} or more',
-                      style: theme.textTheme.titleLarge!.copyWith(
+                      style: theme.textTheme.titleMedium!.copyWith(
                         fontWeight: .bold,
                       ),
                     ),
-                    Text(' dice: ', style: theme.textTheme.titleLarge),
+                    Text(' dice: ', style: theme.textTheme.titleMedium),
                   ],
                 ),
                 ColouredOdds(
@@ -66,14 +66,14 @@ class BettingOdds extends StatelessWidget {
                 Row(
                   mainAxisSize: .min,
                   children: [
-                    Text('Probability of ', style: theme.textTheme.titleLarge),
+                    Text('Probability of ', style: theme.textTheme.titleMedium),
                     Text(
                       'exactly ${perudoState.diceBetCount}',
-                      style: theme.textTheme.titleLarge!.copyWith(
+                      style: theme.textTheme.titleMedium!.copyWith(
                         fontWeight: .bold,
                       ),
                     ),
-                    Text(' dice: ', style: theme.textTheme.titleLarge),
+                    Text(' dice: ', style: theme.textTheme.titleMedium),
                   ],
                 ),
                 ColouredOdds(

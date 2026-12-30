@@ -29,26 +29,26 @@ class PerudoForm extends StatelessWidget {
                       minHeight: constraints.maxHeight - 16.0,
                     ),
                     child: Column(
-                      spacing: 8,
+                      spacing: 16,
                       mainAxisAlignment: .end,
                       children: [
                         ParameterField(
-                          label: 'Total dice count',
+                          label: 'Total number of dice in game',
                           initialValue: perudoState.totalDiceCount,
                           updateDiceCount: perudoState.updateTotalDiceCount,
                         ),
                         ParameterField(
-                          label: 'Dice bet count',
+                          label: "Number of dice you've bet",
                           initialValue: perudoState.diceBetCount,
                           updateDiceCount: perudoState.updateDiceBetCount,
                         ),
                         ParameterField(
-                          label: 'Known dice count',
+                          label: 'Number of dice under your cup',
                           initialValue: perudoState.knownDiceCount,
                           updateDiceCount: perudoState.updateKnownDiceCount,
                         ),
                         ParameterField(
-                          label: 'Matching dice count',
+                          label: 'Matching dice under your cup',
                           initialValue: perudoState.matchingDiceCount,
                           updateDiceCount: perudoState.updateMatchingDiceCount,
                         ),

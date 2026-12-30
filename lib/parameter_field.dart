@@ -54,7 +54,7 @@ class _ParameterFieldState extends State<ParameterField> {
         crossAxisAlignment: .center,
         spacing: 4,
         children: [
-          Text('${widget.label}:', style: theme.textTheme.titleLarge),
+          Text('${widget.label}:', style: theme.textTheme.bodyMedium),
           Row(
             spacing: 4,
             mainAxisSize: MainAxisSize.min,
